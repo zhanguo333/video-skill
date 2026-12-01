@@ -1,0 +1,19 @@
+{
+  "previously_used": [],
+  "videos": [
+    {
+      "name": "SeEat混剪成片-01",
+      "shots": [
+        {"file": "clip-01.mp4", "start": 1.2, "event": "翻锅食物落地", "sticker_x": 70},
+        {"file": "clip-02.mp4", "start": 4.5, "event": "蛋糕滑落"},
+        {"file": "clip-03.mp4", "start": 2.0, "event": "搅拌物喷溅"},
+        {"file": "clip-04.mp4", "start": 6.0, "event": "烤盘掉落"},
+        {"file": "clip-05.mp4", "start": 0.8, "event": "面糊洒出"},
+        {"file": "clip-06.mp4", "start": 3.4, "event": "煎饼翻面失败"},
+        {"file": "clip-07.mp4", "start": 9.1, "event": "料理机失控"},
+        {"file": "clip-08.mp4", "start": 5.7, "event": "食物从烤箱滑出"},
+        {"file": "clip-09.mp4", "start": 1.5, "event": "人物失误与反应"}
+      ]
+    }
+  ]
+}

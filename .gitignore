@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.mp4
+source/
+output/
+my-manifest.json
+batch-report.json
+SeEat混剪成片-*.json
