@@ -1,6 +1,15 @@
 __pycache__/
 *.pyc
 *.mp4
+*.info.json
+*.csv
+contact*.jpg
+staging/
+downloads/
+selection.txt
+candidates.json
+duplicates.json
+download-archive.txt
 source/
 output/
 my-manifest.json

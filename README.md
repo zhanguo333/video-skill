@@ -11,6 +11,18 @@
 
 完整取舍标准见 [剪辑规范](docs/剪辑规范.md)，可复制的任务指令见 [制作提示词](docs/制作提示词.md)。`SKILL.md` 可供支持技能文件的 AI 助手读取。
 
+## 同事如何采集新素材
+
+按 [素材采集流程](docs/素材采集流程.md) 使用关键词生成候选，再把人工选中的公开视频链接下载到暂存区。查看抽帧和重复报告，确认保留的素材后导入自己的 Pixcall 视频文件夹。`scripts/collect_media.py`、`scripts/make_contact_sheet.py`、`scripts/audit_media.py` 分别负责检索与下载、预览、检查与导入；本仓库不包含采集的视频和个人 Pixcall 配置。
+
+同事可以直接克隆仓库并在仓库目录运行下文命令。要让 Codex 把它识别为本地 Skill，可克隆到自己的技能目录：
+
+```powershell
+git clone https://github.com/zhanguo333/video-skill.git "$env:USERPROFILE\.codex\skills\seeat-video-montage"
+```
+
+已经在其他位置克隆的同事，也可以从那个目录直接运行脚本；更新时在克隆目录执行 `git pull`。每人自行配置 Pixcall 本地文件夹路径，API key 不放进仓库。
+
 ## 同事如何使用
 
 1. 安装 FFmpeg，并确认终端能运行 `ffmpeg` 和 `ffprobe`；使用 Python 3.10 或更新版本。

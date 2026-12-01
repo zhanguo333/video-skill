@@ -1,0 +1,15 @@
+# 每行一个检索词。根据本次 SeEat 模板寻找能在约 3.1–3.4 秒讲清楚的失误事件。
+cake fail
+cake falls
+baking fail
+pancake fail
+pizza fail
+cooking fail
+kitchen fail
+blender explodes
+mixer fail
+food spill
+pan breaks
+flour spill
+oven fail
+chocolate disaster
