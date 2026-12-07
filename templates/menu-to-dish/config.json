@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "group_size": 3,
+  "video_seconds": 2.5,
+  "image_seconds": 1.5,
+  "tail_seconds": 4,
+  "music": "media/audio/seeat_music.m4a",
+  "end_card": "media/brand/seeat_endcard.jpg",
+  "series": {
+    "gta": [
+      {
+        "number": 1,
+        "video": "media/masters/gta_master_01-06.mp4",
+        "start": 0.0,
+        "image": "media/dishes/01_ants_i2v_v1.png"
+      },
+      {
+        "number": 2,
+        "video": "media/masters/gta_master_01-06.mp4",
+        "start": 2.5,
+        "image": "media/dishes/02_pigs_in_blankets.png"
+      },
+      {
+        "number": 3,
+        "video": "media/masters/gta_master_01-06.mp4",
+        "start": 5.0,
+        "image": "media/dishes/03_lions_head.png"
+      },
+      {
+        "number": 4,
+        "video": "media/masters/gta_master_01-06.mp4",
+        "start": 7.5,
+        "image": "media/dishes/04_toad_in_the_hole.png"
+      },
+      {
+        "number": 5,
+        "video": "media/masters/gta_master_01-06.mp4",
+        "start": 10.0,
+        "image": "media/dishes/05_devils_on_horseback.png"
+      },
+      {
+        "number": 6,
+        "video": "media/masters/gta_master_01-06.mp4",
+        "start": 12.5,
+        "image": "media/dishes/06_dragons_beard_candy.png"
+      },
+      {
+        "number": 7,
+        "video": "media/masters/gta_master_07-12.mp4",
+        "start": 0.0,
+        "image": "media/dishes/07_rolling_donkey.png"
+      },
+      {
+        "number": 8,
+        "video": "media/masters/gta_master_07-12.mp4",
+        "start": 2.5,
+        "image": "media/dishes/08_eggs_in_purgatory.png"
+      },
+      {
+        "number": 9,
+        "video": "media/masters/gta_master_07-12.mp4",
+        "start": 5.0,
+        "image": "media/dishes/09_heavenly_bacon.png"
+      },
+      {
+        "number": 10,
+        "video": "media/masters/gta_master_07-12.mp4",
+        "start": 7.5,
+        "image": "media/dishes/10_squirrel_fish.png"
+      },
+      {
+        "number": 11,
+        "video": "media/masters/gta_master_07-12.mp4",
+        "start": 10.0,
+        "image": "media/dishes/11_tiger_skin_peppers.png"
+      },
+      {
+        "number": 12,
+        "video": "media/masters/gta_master_07-12.mp4",
+        "start": 12.5,
+        "image": "media/dishes/12_saltimbocca.png"
+      },
+      {
+        "number": 13,
+        "video": "media/masters/gta_master_13-18.mp4",
+        "start": 0.0,
+        "image": "media/dishes/13_floating_island.png"
+      },
+      {
+        "number": 14,
+        "video": "media/masters/gta_master_13-18.mp4",
+        "start": 2.5,
+        "image": "media/dishes/14_brave_potatoes.png"
+      },
+      {
+        "number": 15,
+        "video": "media/masters/gta_master_13-18.mp4",
+        "start": 5.0,
+        "image": "media/dishes/15_buddha_jumps_wall.png"
+      },
+      {
+        "number": 16,
+        "video": "media/masters/gta_master_13-18.mp4",
+        "start": 7.5,
+        "image": "media/dishes/16_beggars_chicken.png"
+      },
+      {
+        "number": 17,
+        "video": "media/masters/gta_master_13-18.mp4",
+        "start": 10.0,
+        "image": "media/dishes/17_cross_bridge_noodles.png"
+      },
+      {
+        "number": 18,
+        "video": "media/masters/gta_master_13-18.mp4",
+        "start": 12.5,
+        "image": "media/dishes/18_fish_crazy_water.png"
+      },
+      {
+        "number": 19,
+        "video": "media/masters/gta_master_19-24.mp4",
+        "start": 0.0,
+        "image": "media/dishes/19_cat_tongues.png"
+      },
+      {
+        "number": 20,
+        "video": "media/masters/gta_master_19-24.mp4",
+        "start": 2.5,
+        "image": "media/dishes/20_angry_penne.png"
+      },
+      {
+        "number": 21,
+        "video": "media/masters/gta_master_19-24.mp4",
+        "start": 5.0,
+        "image": "media/dishes/21_lost_bread.png"
+      },
+      {
+        "number": 22,
+        "video": "media/masters/gta_master_19-24.mp4",
+        "start": 7.5,
+        "image": "media/dishes/22_vol_au_vent.png"
+      },
+      {
+        "number": 23,
+        "video": "media/masters/gta_master_19-24.mp4",
+        "start": 10.0,
+        "image": "media/dishes/23_fried_milk.png"
+      },
+      {
+        "number": 24,
+        "video": "media/masters/gta_master_19-24.mp4",
+        "start": 12.5,
+        "image": "media/dishes/24_broken_eggs.png"
+      },
+      {
+        "number": 25,
+        "video": "media/masters/gta_master_25-29.mp4",
+        "start": 0.0,
+        "image": "media/dishes/25_drooling_chicken.png"
+      },
+      {
+        "number": 26,
+        "video": "media/masters/gta_master_25-29.mp4",
+        "start": 3.0,
+        "image": "media/dishes/26_ox_eyes.png"
+      },
+      {
+        "number": 27,
+        "video": "media/masters/gta_master_25-29.mp4",
+        "start": 6.0,
+        "image": "media/dishes/27_thousand_leaves.png"
+      },
+      {
+        "number": 28,
+        "video": "media/masters/gta_master_25-29.mp4",
+        "start": 9.0,
+        "image": "media/dishes/28_croque_monsieur.png"
+      },
+      {
+        "number": 29,
+        "video": "media/masters/gta_master_25-29.mp4",
+        "start": 12.0,
+        "image": "media/dishes/29_wrinkled_potatoes.png"
+      }
+    ],
+    "lucia": [
+      {
+        "number": 37,
+        "video": "media/lucia/37_couple_lung_slices_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/30_husband_wife_lung_slices.png"
+      },
+      {
+        "number": 38,
+        "video": "media/lucia/38_flies_head_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/31_flys_head.png"
+      },
+      {
+        "number": 39,
+        "video": "media/lucia/39_coffin_bread_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/32_coffin_bread.png"
+      },
+      {
+        "number": 40,
+        "video": "media/lucia/40_race_the_crab_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/33_imitation_crab.png"
+      },
+      {
+        "number": 41,
+        "video": "media/lucia/41_killer_spaghetti_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/34_assassins_spaghetti.png"
+      },
+      {
+        "number": 42,
+        "video": "media/lucia/42_angels_on_horseback_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/35_angels_on_horseback.png"
+      },
+      {
+        "number": 43,
+        "video": "media/lucia/43_welsh_rarebit_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/36_welsh_rarebit.png"
+      },
+      {
+        "number": 44,
+        "video": "media/lucia/44_flying_jacob_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/37_flying_jacob.png"
+      },
+      {
+        "number": 45,
+        "video": "media/lucia/45_divorced_eggs_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/38_divorced_eggs.png"
+      },
+      {
+        "number": 46,
+        "video": "media/lucia/46_old_clothes_v2_lucia_captioned_sfx.mp4",
+        "start": 0,
+        "image": "media/dishes/39_old_clothes.png"
+      }
+    ]
+  }
+}

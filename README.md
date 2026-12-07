@@ -1,4 +1,16 @@
-# SeEat 做饭翻车混剪工具包
+# SeEat 视频模板与技能库
+
+这里收录可复用的视频剪辑脚本、制作规范和 Agent Skill。按需要选择模板：
+
+| 内容 | 用途 | 入口 |
+|---|---|---|
+| 做饭翻车混剪 | 九段失误画面与 Try 品牌转场 | [现有模板](#做饭翻车混剪模板)、[Skill](SKILL.md) |
+| 菜名误读转真实菜图 | GTA/Lucia 镜头按菜名配图，每三道菜一条，使用新版尾卡 | [模板和 Skill](templates/menu-to-dish/README.md) |
+| 短视频拆解 | 逐镜分析短视频，生成可播放的 HTML 报告 | [Skill](skills/short-video-breakdown/SKILL.md) |
+
+菜名转场的媒体包单独放在 [Releases](https://github.com/zhanguo333/video-skill/releases)，源码仓库保留脚本和配置。各模板的媒体、依赖和使用方法见对应说明。
+
+## 做饭翻车混剪模板
 
 给剪辑师和 AI 助手共用的制作规范、提示词、品牌素材与批量导出脚本。目标是稳定制作竖屏做饭翻车短片，同时记录每条视频用了哪些原片。
 

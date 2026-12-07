@@ -1,0 +1,6 @@
+interface:
+  display_name: "短视频拆解"
+  short_description: "粘贴短视频链接，查看中文诊断及原文、分镜和内容结构的可播放报告"
+  default_prompt: "用 $short-video-breakdown 拆解这条短视频，先给我四段反馈，再给我本地报告。"
+policy:
+  allow_implicit_invocation: true
