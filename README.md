@@ -8,7 +8,7 @@
 | 菜名误读转真实菜图 | GTA/Lucia 镜头按菜名配图，每三道菜一条，使用新版尾卡 | [模板和 Skill](templates/menu-to-dish/README.md) |
 | 短视频拆解 | 逐镜分析短视频，生成可播放的 HTML 报告 | [Skill](skills/short-video-breakdown/SKILL.md) |
 
-菜名转场的媒体包单独放在 [Releases](https://github.com/zhanguo333/video-skill/releases)，源码仓库保留脚本和配置。各模板的媒体、依赖和使用方法见对应说明。
+菜名转场可直接下载 [脚本包](https://github.com/zhanguo333/video-skill/releases/download/v2026.12.07-video-templates/seeat-gta-scripts.zip) 和 [媒体包](https://github.com/zhanguo333/video-skill/releases/download/v2026.12.07-video-templates/seeat-gta-media.zip)，解压到同一目录使用。源码和完整依赖说明见 [模板文档](templates/menu-to-dish/README.md)。
 
 ## 做饭翻车混剪模板
 

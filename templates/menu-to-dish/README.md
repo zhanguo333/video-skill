@@ -4,7 +4,7 @@
 
 ## 获取媒体
 
-脚本和配置在仓库中。媒体包（五个已加标题的 GTA 母版、十个 Lucia 镜头、39 张菜图、音乐和尾卡）在本仓库的 [Releases](https://github.com/zhanguo333/video-skill/releases) 中下载 `SeEat_GTA_媒体素材.zip`。将 ZIP 解压到本目录，确认得到 `media/` 文件夹。
+脚本和配置在仓库中。媒体包（五个已加标题的 GTA 母版、十个 Lucia 镜头、39 张菜图、音乐和尾卡）在本仓库的 [Releases](https://github.com/zhanguo333/video-skill/releases/tag/v2026.12.07-video-templates) 中下载 [seeat-gta-media.zip](https://github.com/zhanguo333/video-skill/releases/download/v2026.12.07-video-templates/seeat-gta-media.zip)。将 ZIP 解压到本目录，确认得到 `media/` 文件夹。
 
 ## 运行
 
@@ -30,4 +30,3 @@ python make_videos.py --output-dir D:\成片
 **按菜名核对配对。** 包内 Lucia 37–46 对应菜图 30–39；Lucia 30–35 暂无对应菜图，36 是 Old Clothes 的旧版，使用 46 版。
 
 完整操作流程也写在 [Skill](SKILL.md) 中。
-
