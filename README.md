@@ -7,6 +7,9 @@
 | 做饭翻车混剪 | 九段失误画面与 Try 品牌转场 | [现有模板](#做饭翻车混剪模板)、[Skill](SKILL.md) |
 | 菜名误读转真实菜图 | GTA/Lucia 镜头按菜名配图，每三道菜一条，使用新版尾卡 | [模板和 Skill](templates/menu-to-dish/README.md) |
 | 短视频拆解 | 逐镜分析短视频，生成可播放的 HTML 报告 | [Skill](skills/short-video-breakdown/SKILL.md) |
+| TikTok 对标账号调研 | 采集账号数据、筛选热门视频，保存原片链接与证据 | [Skill](skills/tiktok-benchmark-research/SKILL.md) |
+| 对标原片到 SeEat 脚本 | 先逐镜还原原片，再单独改编成可拍的 SeEat 分镜 | [Skill](skills/seeat-video-adaptation/SKILL.md) |
+| SeEat AI 视频制作 | 生成人物口播或剧情镜头，接入真实产品录屏与声音 | [Skill](skills/seeat-ai-video-production/SKILL.md) |
 
 菜名转场可直接下载 [脚本包](https://github.com/zhanguo333/video-skill/releases/download/v2026.12.07-video-templates/seeat-gta-scripts.zip) 和 [媒体包](https://github.com/zhanguo333/video-skill/releases/download/v2026.12.07-video-templates/seeat-gta-media.zip)，解压到同一目录使用。源码和完整依赖说明见 [模板文档](templates/menu-to-dish/README.md)。
 
